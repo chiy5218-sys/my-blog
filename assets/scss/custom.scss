@@ -1,3 +1,4 @@
-/*
-    You can add your own custom styles here.
-*/
+// Override Stack's inline tint, keeping the sky clear above the category name.
+.template-archives .subsection-list .has-image .article-details {
+    background: linear-gradient(to top, rgba(3, 10, 20, 0.8), transparent 57%) !important;
+}

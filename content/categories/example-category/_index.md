@@ -1,7 +1,7 @@
 ---
 title: project
 description: Some ideas about projects
-image:
+image: earth-at-night.jpg
 
 # Badge style
 style:

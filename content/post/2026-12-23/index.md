@@ -5,7 +5,7 @@ slug: "2026-12-23"
 date: 2026-12-23
 draft: false
 categories:
-    - 每日收获
+    - diary
 tags:
     - 实习
     - 电源完整性
